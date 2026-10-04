@@ -111,7 +111,7 @@ motto: "Code with precision, architect for scale, innovate with purpose."
           </a>
         </p>
       </div>
-      <p><b>A full-scale campus ecosystem & peer-to-peer marketplace.</b></p>
+      <p><b>A full-scale campus ecosystem & peer-to-peer student marketplace.</b></p>
       <ul>
         <li>⚡ Real-time chat, notifications & live feeds via <b>WebSockets</b></li>
         <li>💼 Dedicated portals for student internships, placements, events & hackathons</li>
@@ -126,6 +126,90 @@ motto: "Code with precision, architect for scale, innovate with purpose."
         <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socket.io&logoColor=white" />
       </p>
     </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <h3>🛡️ CyberGuard AI</h3>
+        <p>
+          <a href="https://cyberguard-ai-one.vercel.app/">
+            <img src="https://img.shields.io/badge/LIVE_DEMO-00F2FE?style=for-the-badge&logo=vercel&logoColor=black" />
+          </a>
+          <a href="https://github.com/Siddhartha39/Cyberguard-AI">
+            <img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" />
+          </a>
+        </p>
+      </div>
+      <p><b>Intelligent cybersecurity platform for real-time threat detection & vulnerability analysis.</b></p>
+      <ul>
+        <li>🤖 AI/ML-driven automated threat classification and malicious payload scanning</li>
+        <li>🔍 Real-time phishing URL detection and network traffic anomaly monitoring</li>
+        <li>⚡ Headless Playwright crawler with <b>< 25ms</b> fast-triage heuristic classifier</li>
+        <li>🧩 Production Manifest V3 Chrome Extension with autonomous edge DoH shield</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
+        <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+  <!-- Row 2 -->
+  <tr>
+    <td width="50%" valign="top">
+      <div align="center">
+        <h3>🌊 PRAVAH AI</h3>
+        <p>
+          <a href="https://pravah-ai-kappa.vercel.app/">
+            <img src="https://img.shields.io/badge/LIVE_DEMO-00F2FE?style=for-the-badge&logo=vercel&logoColor=black" />
+          </a>
+          <a href="https://github.com/Siddhartha39/Pravah-AI">
+            <img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" />
+          </a>
+          <img src="https://img.shields.io/badge/AVINYA_2026-FINALIST-10B981?style=for-the-badge" />
+        </p>
+      </div>
+      <p><b>Autonomous disaster intelligence, live hazard geofences & safe detour routing.</b></p>
+      <ul>
+        <li>📍 Converts noisy citizen SOS beacons and IoT telemetry into verified hazard polygons</li>
+        <li>⚡ Real-time hazard geofencing broadcasted across devices via <b>Firebase Cloud</b></li>
+        <li>🗺️ Safe risk-aware evacuation detours with natural voice radar warnings</li>
+        <li>🏆 <b>AVINYA 2026 Finalist</b> (PRAKRITI Final Round)</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+        <img src="https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
+        <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socket.io&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <div align="center">
+        <h3>⚡ Waste2Watt</h3>
+        <p>
+          <a href="https://github.com/Siddhartha39/Waste2watt">
+            <img src="https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white" />
+          </a>
+          <img src="https://img.shields.io/badge/CLEAN_ENERGY-CIRCULAR-38BDF8?style=for-the-badge" />
+        </p>
+      </div>
+      <p><b>Decentralized smart waste-to-energy network converting organic waste into clean electricity.</b></p>
+      <ul>
+        <li>🌱 Circular renewable microgrid connecting households, electric fleets & bio-digesters</li>
+        <li>👁️ <b>Edge Computer Vision</b> for automated real-time organic waste segregation</li>
+        <li>🚚 Dynamic Traveling Collector Route Solvers (TSP) for electric collection fleets</li>
+        <li>⚡ IoT bioreactor telemetry and decentralized carbon offset accounting</li>
+      </ul>
+      <p align="center">
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/IoT_Telemetry-FF6C37?style=flat-square" />
+        <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+  <!-- Row 3 -->
+  <tr>
     <td width="50%" valign="top">
       <div align="center">
         <h3>🛡️ Safepath</h3>
@@ -146,39 +230,8 @@ motto: "Code with precision, architect for scale, innovate with purpose."
       <p align="center">
         <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
         <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" />
-        <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
         <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" />
         <img src="https://img.shields.io/badge/GPS_Telemetry-EA4335?style=flat-square&logo=googlemaps&logoColor=white" />
-      </p>
-    </td>
-  </tr>
-  <!-- Row 2 -->
-  <tr>
-    <td width="50%" valign="top">
-      <div align="center">
-        <h3>🛡️ CyberGuard AI</h3>
-        <p>
-          <a href="https://cyberguard-ai-one.vercel.app/">
-            <img src="https://img.shields.io/badge/LIVE_DEMO-00F2FE?style=for-the-badge&logo=vercel&logoColor=black" />
-          </a>
-          <a href="https://github.com/Siddhartha39/CyberGuard-AI">
-            <img src="https://img.shields.io/badge/REPO-181717?style=for-the-badge&logo=github&logoColor=white" />
-          </a>
-        </p>
-      </div>
-      <p><b>Intelligent cybersecurity platform for real-time threat detection & vulnerability analysis.</b></p>
-      <ul>
-        <li>🤖 AI/ML-driven automated threat classification and malicious payload scanning</li>
-        <li>🔍 Real-time phishing URL detection and network traffic anomaly monitoring</li>
-        <li>⚡ Interactive threat intelligence dashboard with instant vulnerability scoring</li>
-        <li>🔒 Engineered robust, scalable APIs for rapid incident response & reporting</li>
-      </ul>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-        <img src="https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white" />
-        <img src="https://img.shields.io/badge/AI_Security-8A2BE2?style=flat-square&logo=openai&logoColor=white" />
-        <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white" />
       </p>
     </td>
     <td width="50%" valign="top">
@@ -265,8 +318,12 @@ motto: "Code with precision, architect for scale, innovate with purpose."
 
 <div align="center">
 
-  <p>I'm always open to discussing new opportunities, collaborations, freelance projects, or innovative tech ideas.</p>
+  <p>I'm always open to discussing new opportunities, collaborations, freelance projects, or innovative tech ideas. You can also chat directly with my interactive AI digital twin!</p>
 
+  <a href="https://siddharthaportfolio3939.vercel.app/">
+    <img src="https://img.shields.io/badge/🤖_CHAT_WITH_SIDDHARTHA_AI-8A2BE2?style=for-the-badge&logoColor=white" />
+  </a>
+  &nbsp;
   <a href="mailto:6387siddhartha@gmail.com">
     <img src="https://img.shields.io/badge/SEND_AN_EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
