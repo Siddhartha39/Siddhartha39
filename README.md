@@ -130,7 +130,7 @@ motto: "Code with precision, architect for scale, innovate with purpose."
       <div align="center">
         <h3>🛡️ CyberGuard AI</h3>
         <p>
-          <a href="https://cyberguard-ai-one.vercel.app/">
+          <a href="https://cyberguard-aii.vercel.app/">
             <img src="https://img.shields.io/badge/LIVE_DEMO-00F2FE?style=for-the-badge&logo=vercel&logoColor=black" />
           </a>
           <a href="https://github.com/Siddhartha39/Cyberguard-AI">
