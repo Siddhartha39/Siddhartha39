@@ -1,84 +1,209 @@
-<img src="./kanpur.svg" width="100%" alt="Siddhartha Singh, full-stack developer and AI coding agent evaluator in Kanpur, India" />
+<h2 align="center">🚀 Featured Projects</h2>
 
 <p align="center">
-  <a href="https://siddharthaportfolio3939.vercel.app/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/siddhartha-singh-3939s"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="mailto:6387siddhartha@gmail.com"><strong>Email</strong></a>
+  <i>Exploring cybersecurity, artificial intelligence and real-time applications.</i>
 </p>
 
-I’m **Siddhartha**, a pre-final-year computer science student at **PSIT Kanpur** (B.Tech, 2028). I build full-stack apps and evaluate AI coding agents at **Handshake AI**.
-
-I like working on problems where timing matters. Can a browser spot a fake login page before you enter a password? Can one driver’s report warn the next driver about a hazard?
-
-## Selected projects
-
 <table>
-  <tr>
-    <td align="center" width="88"><a href="https://github.com/Siddhartha39/Cyberguard-AI"><img src="./guard.svg" width="72" alt="CyberGuard AI" /></a></td>
-    <td>
-      <strong><a href="https://github.com/Siddhartha39/Cyberguard-AI">CyberGuard AI</a></strong> &nbsp; · &nbsp; <a href="https://cyberguard-aii.vercel.app/">Try the scanner ↗</a><br />
-      I built a phishing detector that combines URL, DNS and TLS checks with visual fingerprints of web pages. A Chrome extension flags suspicious links and an AI assistant explains why.<br />
-      <sub>Python · FastAPI · scikit-learn · React · RAG · Android</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="88"><a href="https://github.com/Siddhartha39/Safepath"><img src="./route.svg" width="72" alt="SafePath" /></a></td>
-    <td>
-      <strong><a href="https://github.com/Siddhartha39/Safepath">SafePath</a></strong><br />
-      Drivers mark hazards on a map. I used GPS and WebSockets to warn nearby drivers and tuned MongoDB queries to deliver alerts faster.<br />
-      <sub>React · Node.js · Express · MongoDB · WebSockets</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="88"><a href="https://github.com/Siddhartha39/campuskart_93"><img src="./market.svg" width="72" alt="CampusKart" /></a></td>
-    <td>
-      <strong><a href="https://github.com/Siddhartha39/campuskart_93">CampusKart</a></strong> &nbsp; · &nbsp; <a href="https://www.campuskart.shop/">Visit the marketplace ↗</a><br />
-      Students can list items with photos, chat with sellers and follow campus events, internships and hackathons. I’m listed as a co-inventor on the <a href="https://drive.google.com/file/d/1_tJ8aHVgBbpGfgFHh5ZfyA5qSUS-Dwnl/view?usp=sharing">published patent application</a>.<br />
-      <sub>React · TypeScript · Firebase · Real-time chat</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="88"><a href="https://github.com/Siddhartha39/SwasthFarm"><img src="./farm.svg" width="72" alt="SwasthFarm" /></a></td>
-    <td>
-      <strong><a href="https://github.com/Siddhartha39/SwasthFarm">SwasthFarm</a></strong> &nbsp; · &nbsp; <a href="https://swasthfarm.netlify.app/">Explore the app ↗</a><br />
-      I designed a poultry dashboard for flocks of over 10,000 birds. Farmers get weather alerts and can ask a chatbot about biosecurity practices.<br />
-      <sub>JavaScript · Firebase · WeatherAPI</sub>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+<img src="./guard.svg" width="85" alt="CyberGuard AI"/>
+
+<h3>CyberGuard AI</h3>
+
+<img src="https://img.shields.io/badge/CYBERSECURITY-0D1117?style=for-the-badge&logo=hackthebox&logoColor=58F7D5" />
+
+<p><b>AI-powered phishing detection and threat intelligence</b></p>
+
+</div>
+
+- 🛡️ Real-time phishing detection and brand impersonation analysis
+- 🔍 DNS, TLS and 64-bit perceptual hashing
+- 🧠 RAG-powered security copilot
+- 🧩 Chrome extension and Android application
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,react,sklearn,tailwind&theme=dark" height="38"/>
+
+<br/><br/>
+
+<a href="https://cyberguard-aii.vercel.app/">
+<img src="https://img.shields.io/badge/Live_Demo-58F7D5?style=for-the-badge&logo=vercel&logoColor=black"/>
+</a>
+<a href="https://github.com/Siddhartha39/Cyberguard-AI">
+<img src="https://img.shields.io/badge/Source_Code-21262D?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+</td>
+
+<td width="50%" valign="top">
+
+<div align="center">
+
+<img src="./market.svg" width="85" alt="CampusKart"/>
+
+<h3>CampusKart</h3>
+
+<img src="https://img.shields.io/badge/PATENT_APPLICATION_PUBLISHED-0D1117?style=for-the-badge&logo=googlescholar&logoColor=FFD700"/>
+
+<p><b>A digital marketplace and community for students</b></p>
+
+</div>
+
+- 🛒 Peer-to-peer student marketplace
+- 💬 Real-time messaging and notifications
+- 💼 Internship and placement opportunities
+- 🎓 Campus events and hackathon discovery
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,typescript,firebase,supabase,tailwind&theme=dark" height="38"/>
+
+<br/><br/>
+
+<a href="https://www.campuskart.shop/">
+<img src="https://img.shields.io/badge/Live_Demo-58F7D5?style=for-the-badge&logo=googlechrome&logoColor=black"/>
+</a>
+<a href="https://github.com/Siddhartha39/campuskart_93">
+<img src="https://img.shields.io/badge/Source_Code-21262D?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/>
+
+<a href="https://drive.google.com/file/d/1_tJ8aHVgBbpGfgFHh5ZfyA5qSUS-Dwnl/view?usp=sharing">
+<img src="https://img.shields.io/badge/View_Patent_Application-FFD700?style=flat-square&logo=googledrive&logoColor=black"/>
+</a>
+
+</div>
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<div align="center">
+
+<img src="./route.svg" width="85" alt="SafePath"/>
+
+<h3>SafePath</h3>
+
+<img src="https://img.shields.io/badge/REAL--TIME_SYSTEMS-0D1117?style=for-the-badge&logo=googlemaps&logoColor=FF758F"/>
+
+<p><b>Real-time road safety and hazard alert platform</b></p>
+
+</div>
+
+- 📍 GPS-based location tracking
+- 🚨 Instant accident and hazard alerts
+- ⚡ Live communication through WebSockets
+- 🗄️ Optimized MongoDB queries for faster alerts
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,js&theme=dark" height="38"/>
+
+<br/><br/>
+
+<a href="https://github.com/Siddhartha39/Safepath">
+<img src="https://img.shields.io/badge/Explore_Repository-FF758F?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</div>
+</td>
+
+<td width="50%" valign="top">
+
+<div align="center">
+
+<img src="./farm.svg" width="85" alt="SwasthFarm"/>
+
+<h3>SwasthFarm</h3>
+
+<img src="https://img.shields.io/badge/AI_%26_AGRITECH-0D1117?style=for-the-badge&logo=leaflet&logoColor=98E88B"/>
+
+<p><b>AI-assisted poultry health and farm management</b></p>
+
+</div>
+
+- 🐔 Designed to monitor 10,000+ birds
+- 🌦️ Automated weather-based alerts
+- 🤖 AI chatbot for biosecurity guidance
+- 📊 Real-time farm monitoring with Firebase
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,firebase,netlify&theme=dark" height="38"/>
+
+<br/><br/>
+
+<a href="https://swasthfarm.netlify.app/">
+<img src="https://img.shields.io/badge/Live_Demo-98E88B?style=for-the-badge&logo=netlify&logoColor=black"/>
+</a>
+<a href="https://github.com/Siddhartha39/SwasthFarm">
+<img src="https://img.shields.io/badge/Source_Code-21262D?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+</td>
+</tr>
 </table>
 
-I’ve also worked on [disaster routing with PRAVAH AI](https://github.com/Siddhartha39/Pravah-AI) and [waste collection planning with Waste2Watt](https://github.com/Siddhartha39/Waste2watt).
-
-## Work and leadership
-
-- **AI Coding Agent Evaluator · Handshake AI** (contract, Dec 2026–present)  
-  I test AI-generated code on real programming tasks, reproduce bugs and explain where the code could be more efficient.
-- **Freelance Web Developer** (Jan 2026–present)  
-  I built a website and lead-tracking CRM for [Renuvia Recycling](https://renuviarecycling.com/) and an online store with a sales CRM for **Galaxy Computers & Services**.
-- **Technical Head · IGNITIA 2K27**  
-  I lead the team behind registration, the festival website and on-site technical support at PSIT Kanpur.
-- **College Ambassador · [IIT Bombay Techfest 2026–27](https://i.ibb.co/bgJtWgbG/ca-iit-bombay.png)**
-
-## Hackathons and awards
-
-- **2nd place** at [BuildForge 2026](https://i.ibb.co/bMfH4Xz7/buildforge.jpg), organised by Invoqe.
-- Reached the hackathon finals **twice at IIT Guwahati** and **once at IIT Bhubaneswar**.
-- Ranked **13th among 500+ teams** in the Smart India Hackathon 2025 internal round.
-- Won the [PSIT Tech Expo](https://erp.psit.ac.in/Document/Verify/PSITKNP28012557) and Protech twice ([first certificate](https://erp.psit.ac.in/Document/Verify/PSITKNP23062514) · [second certificate](https://erp.psit.ac.in/Document/Verify/PSITKNP23062510)).
+<br/>
 
 <details>
-<summary><strong>Languages, tools and techniques</strong></summary>
+<summary><b>⚡ Explore More Projects</b></summary>
 
-| Area | What I use |
-| --- | --- |
-| Languages | Python, TypeScript, JavaScript, C, C++, SQL, HTML, CSS |
-| Web | React, Vite, Tailwind CSS, Node.js, Express, FastAPI, WebSockets |
-| AI | scikit-learn, NLP feature extraction, retrieval-augmented generation |
-| Security | Phishing detection, threat intelligence, TLS inspection, perceptual hashing, Chrome Extension APIs |
-| Data and tools | MongoDB, MySQL, Firebase, Git, Docker, Postman, Playwright |
+<br/>
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+
+<h3>🌊 PRAVAH AI</h3>
+
+<p>Disaster intelligence platform with live hazard detection, emergency alerts and safer evacuation routes.</p>
+
+<img src="https://img.shields.io/badge/AVINYA_2026-FINALIST-9D8CFF?style=flat-square"/>
+
+<br/><br/>
+
+<a href="https://github.com/Siddhartha39/Pravah-AI">
+<img src="https://img.shields.io/badge/View_Project-9D8CFF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</td>
+
+<td width="50%" valign="top" align="center">
+
+<h3>⚡ Waste2Watt</h3>
+
+<p>Smart waste-to-energy platform combining computer vision, IoT monitoring and optimized collection routes.</p>
+
+<img src="https://img.shields.io/badge/SUSTAINABILITY-CLEAN_ENERGY-58F7D5?style=flat-square"/>
+
+<br/><br/>
+
+<a href="https://github.com/Siddhartha39/Waste2watt">
+<img src="https://img.shields.io/badge/View_Project-58F7D5?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+</td>
+</tr>
+</table>
 
 </details>
 
----
+<br/>
 
-**Open to software engineering and applied AI internships.** [Get in touch](mailto:6387siddhartha@gmail.com)
+<div align="center">
+
+<a href="https://github.com/Siddhartha39?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_All_Repositories_→-161B22?style=for-the-badge&logo=github&logoColor=58F7D5"/>
+</a>
+
+</div>
