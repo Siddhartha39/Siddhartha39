@@ -33,9 +33,16 @@
 
 ## 👨‍💻 About Me
 
+<img src="./panel-intro.svg" width="100%" alt="Siddhartha Singh, PSIT Kanpur, class of 2028. Full-stack development, security and AI." />
+
+<details>
+<summary><strong>Read my introduction</strong></summary>
+
 I'm **Siddhartha Singh**, a pre-final-year B.Tech Computer Science and Engineering student at **PSIT Kanpur**, graduating in **2028**.
 
 I build full-stack applications, develop AI-powered cybersecurity solutions and evaluate AI coding agents. I enjoy working on real-time systems, interactive 3D experiences and software that solves everyday problems.
+
+</details>
 
 <img src="./about.svg" width="100%" alt="Siddhartha Singh, PSIT Kanpur CSE 2028. AI coding agent evaluator at Handshake AI, technical head of IGNITIA 2K27 and developer of CyberGuard AI. Open to internships and remote work." />
 
@@ -50,6 +57,13 @@ I build full-stack applications, develop AI-powered cybersecurity solutions and 
 <!-- ==================== EXPERIENCE ==================== -->
 
 <h2><img src="./experience.svg" width="100%" alt="Experience &amp; Leadership" /></h2>
+
+<img src="./panel-roles.svg" width="100%" alt="Handshake AI, freelance web development, IGNITIA and IIT Bombay Techfest" />
+
+[Renuvia Recycling](https://renuviarecycling.com/) · [Techfest certificate](https://i.ibb.co/bgJtWgbG/ca-iit-bombay.png)
+
+<details>
+<summary><strong>Experience and client work</strong></summary>
 
 ### 🤖 AI Coding Agent Evaluator — Handshake AI
 
@@ -89,11 +103,18 @@ I build full-stack applications, develop AI-powered cybersecurity solutions and 
 <img src="https://img.shields.io/badge/View_Certificate-58F7D5?style=flat-square&logo=googledrive&logoColor=black"/>
 </a>
 
+</details>
+
 ---
 
 <!-- ==================== TECHNOLOGY STACK ==================== -->
 
 <h2><img src="./stack.svg" width="100%" alt="Technology Stack" /></h2>
+
+<img src="./panel-tools.svg" width="100%" alt="Languages, web frameworks, databases, AI, security and tools" />
+
+<details>
+<summary><strong>Technology icons and detailed skills</strong></summary>
 
 <div align="center">
 
@@ -149,15 +170,15 @@ I build full-stack applications, develop AI-powered cybersecurity solutions and 
 
 </details>
 
+</details>
+
 ---
 
 <!-- ==================== FEATURED PROJECTS ==================== -->
 
 <h2><img src="./projects.svg" width="100%" alt="Featured Projects" /></h2>
 
-<p align="center">
-  <i>Cybersecurity • Artificial Intelligence • Real-Time Applications</i>
-</p>
+<img src="./panel-showcase.svg" width="100%" alt="Cybersecurity, applied AI and real-time apps" />
 
 <table>
 <tr>
@@ -279,17 +300,7 @@ I build full-stack applications, develop AI-powered cybersecurity solutions and 
 
 <h2><img src="./creative.svg" width="100%" alt="Creative Development" /></h2>
 
-<div align="center">
-
-<p>
-I also enjoy turning traditional websites into interactive experiences with 3D environments, animations and game-inspired navigation.
-</p>
-
-<img src="https://skillicons.dev/icons?i=threejs,nextjs,react,typescript&theme=dark" height="45" alt="Creative development tools"/>
-
-<br/><br/>
-
-</div>
+<img src="./panel-studio.svg" width="100%" alt="Interactive 3D experiences with Three.js, Next.js, React and TypeScript" />
 
 <table>
 <tr>
@@ -323,6 +334,13 @@ I also enjoy turning traditional websites into interactive experiences with 3D e
 
 <h2><img src="./awards.svg" width="100%" alt="Achievements &amp; Recognition" /></h2>
 
+<img src="./panel-wins.svg" width="100%" alt="BuildForge runner-up, three IIT hackathon finals, PSIT wins and campus leadership" />
+
+[BuildForge](https://i.ibb.co/bMfH4Xz7/buildforge.jpg) · [Tech Expo](https://erp.psit.ac.in/Document/Verify/PSITKNP28012557) · [Protech 1](https://erp.psit.ac.in/Document/Verify/PSITKNP23062514) · [Protech 2](https://erp.psit.ac.in/Document/Verify/PSITKNP23062510) · [PRAVAH AI](https://github.com/Siddhartha39/Pravah-AI)
+
+<details>
+<summary><strong>Full results and certificates</strong></summary>
+
 <div align="center">
 
 <img src="https://img.shields.io/badge/BuildForge-Runner_Up-FFD700?style=for-the-badge"/>
@@ -345,11 +363,20 @@ I also enjoy turning traditional websites into interactive experiences with 3D e
 | 🌊 **AVINYA 2026** | Finalist with PRAVAH AI | [Project](https://github.com/Siddhartha39/Pravah-AI) |
 | ⚡ **IGNITIA 2K27** | Technical Head, PSIT Kanpur | — |
 
+</details>
+
 ---
 
 <!-- ==================== RESEARCH AND INNOVATION ==================== -->
 
 <h2><img src="./research.svg" width="100%" alt="Research &amp; Innovation" /></h2>
+
+<img src="./panel-lab.svg" width="100%" alt="CampusKart published patent application and CyberGuard AI research" />
+
+[CampusKart patent publication](https://drive.google.com/file/d/1_tJ8aHVgBbpGfgFHh5ZfyA5qSUS-Dwnl/view?usp=sharing) · [CyberGuard AI research](https://github.com/Siddhartha39/Cyberguard-AI)
+
+<details>
+<summary><strong>Publication details and research methods</strong></summary>
 
 ### 📜 CampusKart — Published Patent Application
 
@@ -381,11 +408,18 @@ My research explores phishing and brand impersonation detection through a combin
 <img src="https://img.shields.io/badge/Explore_Research_Project-58F7D5?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
+</details>
+
 ---
 
 <!-- ==================== GITHUB ANALYTICS ==================== -->
 
 <h2><img src="./analytics.svg" width="100%" alt="GitHub Analytics" /></h2>
+
+<img src="./panel-numbers.svg" width="100%" alt="Six featured apps and two interactive portfolios" />
+
+<details>
+<summary><strong>View live GitHub stats, streak and contribution graph</strong></summary>
 
 <div align="center">
 
@@ -408,11 +442,18 @@ My research explores phishing and brand impersonation detection through a combin
 
 </div>
 
+</details>
+
 ---
 
 <!-- ==================== CURRENT FOCUS ==================== -->
 
 <h2><img src="./exploring.svg" width="100%" alt="Currently Exploring" /></h2>
+
+<img src="./panel-focus.svg" width="100%" alt="AI agents, cybersecurity, mobile AI, distributed systems, algorithms and 3D development" />
+
+<details>
+<summary><strong>Read my learning goals</strong></summary>
 
 - 🧠 AI coding agents and model evaluation
 - 🛡️ Explainable phishing detection and cybersecurity
@@ -420,6 +461,8 @@ My research explores phishing and brand impersonation detection through a combin
 - ⚡ Scalable backend architecture and distributed systems
 - 🎮 Three.js, WebGL and immersive 3D experiences
 - 🧩 Data structures, algorithms and system design
+
+</details>
 
 ---
 
@@ -429,13 +472,9 @@ My research explores phishing and brand impersonation detection through a combin
 
 <div align="center">
 
-<p>
-I'm actively seeking <b>software engineering internships, AI opportunities, remote roles and freelance projects.</b>
-</p>
+<img src="./panel-hello.svg" width="100%" alt="Open to software engineering and AI internships, remote work and freelance projects. Email 6387siddhartha@gmail.com" />
 
-<p>
-Interested in cybersecurity, building something together or discussing a project?
-</p>
+<br/><br/>
 
 <a href="https://siddharthaportfolio3939.vercel.app/">
 <img src="https://img.shields.io/badge/Visit_My_Portfolio-58F7D5?style=for-the-badge&logo=vercel&logoColor=black"/>
