@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="420" viewBox="0 0 480 420" role="img" aria-label="SafePath">
+<defs>
+<linearGradient id="space" x2="1" y2="1"><stop stop-color="#0b1228"/><stop offset=".63" stop-color="#111831"/><stop offset="1" stop-color="#24204a"/></linearGradient>
+<radialGradient id="light"><stop stop-color="#ff899e" stop-opacity=".36"/><stop offset="1" stop-color="#ff899e" stop-opacity="0"/></radialGradient>
+<linearGradient id="rim" x2="1" y2="1"><stop stop-color="#ff899e"/><stop offset=".52" stop-color="#384365"/><stop offset="1" stop-color="#ff899e"/></linearGradient>
+<clipPath id="panel"><rect width="480" height="420" rx="22"/></clipPath>
+</defs>
+<style>
+@media(prefers-reduced-motion:no-preference){
+.aurora{animation:aurora 7s ease-in-out infinite alternate}
+.dust{animation:dust 14s -2s linear infinite alternate}
+.tide{animation:tide 9.7s ease-in-out infinite alternate}
+.shine{animation:shine 12s -2.8s linear infinite}
+.floating{animation:float 4s ease-in-out infinite alternate}
+}
+@keyframes aurora{from{transform:translate(12px,-52px)}to{transform:translate(-64px,196px)}}
+@keyframes dust{to{transform:translate(-34px,-60px);opacity:.42}}
+@keyframes tide{to{transform:translate(-160px,-27px)}}
+@keyframes shine{to{stroke-dashoffset:-1750}}
+@keyframes float{to{transform:translateY(6px)}}
+</style>
+<g clip-path="url(#panel)"><rect width="480" height="420" fill="url(#space)"/>
+<g class="aurora"><circle cx="436" cy="89" r="213" fill="url(#light)"/><circle cx="30" cy="248" r="214" fill="url(#light)" opacity=".38"/></g>
+<g class="dust" fill="#c0dcfe"><circle cx="362" cy="102" r="1.3" opacity="0.19"/><circle cx="70" cy="233" r="0.6" opacity="0.28"/><circle cx="497" cy="212" r="1.2" opacity="0.30"/><circle cx="385" cy="370" r="1.3" opacity="0.58"/><circle cx="518" cy="131" r="0.8" opacity="0.42"/><circle cx="443" cy="200" r="1.4" opacity="0.31"/><circle cx="306" cy="81" r="0.9" opacity="0.36"/><circle cx="122" cy="421" r="1.1" opacity="0.32"/><circle cx="408" cy="53" r="0.7" opacity="0.50"/><circle cx="220" cy="411" r="1.1" opacity="0.21"/><circle cx="150" cy="328" r="1.4" opacity="0.48"/><circle cx="499" cy="26" r="1.6" opacity="0.38"/><circle cx="257" cy="148" r="1.6" opacity="0.29"/><circle cx="117" cy="334" r="1.0" opacity="0.50"/><circle cx="506" cy="331" r="0.8" opacity="0.59"/><circle cx="346" cy="443" r="1.1" opacity="0.55"/><circle cx="66" cy="78" r="0.8" opacity="0.45"/><circle cx="507" cy="224" r="0.8" opacity="0.18"/><circle cx="185" cy="122" r="1.6" opacity="0.16"/><circle cx="236" cy="417" r="1.3" opacity="0.33"/><circle cx="196" cy="13" r="0.9" opacity="0.20"/><circle cx="514" cy="132" r="1.7" opacity="0.63"/><circle cx="288" cy="381" r="0.8" opacity="0.51"/><circle cx="52" cy="240" r="1.7" opacity="0.34"/><circle cx="75" cy="144" r="0.6" opacity="0.55"/><circle cx="4" cy="111" r="0.5" opacity="0.24"/><circle cx="0" cy="241" r="1.0" opacity="0.52"/><circle cx="240" cy="56" r="1.6" opacity="0.47"/><circle cx="480" cy="6" r="1.1" opacity="0.14"/><circle cx="222" cy="12" r="1.7" opacity="0.31"/><circle cx="14" cy="449" r="1.1" opacity="0.32"/><circle cx="292" cy="398" r="1.2" opacity="0.35"/><circle cx="497" cy="341" r="1.1" opacity="0.54"/><circle cx="130" cy="139" r="1.2" opacity="0.30"/><circle cx="348" cy="348" r="1.7" opacity="0.43"/><circle cx="464" cy="27" r="0.9" opacity="0.14"/><circle cx="467" cy="21" r="0.7" opacity="0.30"/><circle cx="113" cy="198" r="1.5" opacity="0.60"/><circle cx="0" cy="353" r="1.4" opacity="0.19"/><circle cx="163" cy="251" r="1.1" opacity="0.15"/><circle cx="254" cy="320" r="0.7" opacity="0.33"/><circle cx="196" cy="161" r="0.9" opacity="0.62"/><circle cx="299" cy="31" r="1.4" opacity="0.42"/><circle cx="379" cy="372" r="1.7" opacity="0.47"/><circle cx="402" cy="97" r="1.5" opacity="0.19"/><circle cx="205" cy="292" r="1.6" opacity="0.60"/><circle cx="416" cy="12" r="0.5" opacity="0.52"/><circle cx="400" cy="365" r="1.7" opacity="0.25"/><circle cx="268" cy="281" r="1.0" opacity="0.44"/><circle cx="277" cy="52" r="1.1" opacity="0.13"/><circle cx="222" cy="388" r="0.8" opacity="0.37"/><circle cx="439" cy="159" r="1.6" opacity="0.52"/><circle cx="335" cy="47" r="1.1" opacity="0.30"/><circle cx="139" cy="167" r="0.9" opacity="0.51"/><circle cx="312" cy="401" r="1.7" opacity="0.34"/><circle cx="246" cy="285" r="0.7" opacity="0.20"/><circle cx="105" cy="38" r="1.2" opacity="0.39"/><circle cx="282" cy="103" r="1.5" opacity="0.39"/><circle cx="472" cy="78" r="1.6" opacity="0.36"/><circle cx="95" cy="158" r="1.4" opacity="0.53"/><circle cx="503" cy="317" r="0.5" opacity="0.55"/><circle cx="305" cy="255" r="0.7" opacity="0.42"/><circle cx="452" cy="296" r="1.4" opacity="0.36"/><circle cx="184" cy="214" r="1.2" opacity="0.40"/><circle cx="38" cy="412" r="1.2" opacity="0.58"/><circle cx="128" cy="389" r="1.4" opacity="0.59"/><circle cx="412" cy="417" r="1.1" opacity="0.23"/><circle cx="478" cy="327" r="0.8" opacity="0.34"/><circle cx="431" cy="8" r="0.9" opacity="0.49"/><circle cx="45" cy="284" r="0.8" opacity="0.57"/><circle cx="7" cy="116" r="1.6" opacity="0.54"/><circle cx="77" cy="63" r="0.8" opacity="0.13"/><circle cx="488" cy="92" r="1.6" opacity="0.47"/><circle cx="437" cy="204" r="1.4" opacity="0.56"/><circle cx="349" cy="263" r="1.0" opacity="0.62"/><circle cx="200" cy="178" r="0.6" opacity="0.34"/><circle cx="12" cy="433" r="1.2" opacity="0.17"/><circle cx="100" cy="476" r="1.4" opacity="0.27"/><circle cx="455" cy="263" r="1.6" opacity="0.48"/><circle cx="373" cy="3" r="1.0" opacity="0.61"/><circle cx="200" cy="105" r="0.8" opacity="0.54"/><circle cx="154" cy="249" r="1.1" opacity="0.20"/><circle cx="146" cy="117" r="1.3" opacity="0.55"/><circle cx="288" cy="370" r="1.5" opacity="0.34"/><circle cx="33" cy="349" r="1.5" opacity="0.42"/><circle cx="138" cy="281" r="1.0" opacity="0.53"/><circle cx="406" cy="201" r="1.6" opacity="0.40"/><circle cx="510" cy="60" r="1.6" opacity="0.35"/><circle cx="80" cy="104" r="1.5" opacity="0.30"/><circle cx="91" cy="295" r="1.3" opacity="0.55"/><circle cx="457" cy="450" r="1.6" opacity="0.32"/><circle cx="430" cy="112" r="1.7" opacity="0.31"/></g>
+<g class="tide" fill="none" stroke="#ff899e" stroke-width="1.15" opacity=".26"><path d="M-180 350 Q-10 260 175 361 T540 299 T880 340" /><path d="M-180 356 Q-10 273 175 367 T540 305 T880 340" /><path d="M-180 362 Q-10 286 175 373 T540 311 T880 340" /><path d="M-180 368 Q-10 299 175 379 T540 317 T880 340" /><path d="M-180 374 Q-10 312 175 385 T540 323 T880 340" /><path d="M-180 380 Q-10 325 175 391 T540 329 T880 340" /><path d="M-180 386 Q-10 338 175 397 T540 335 T880 340" /><path d="M-180 392 Q-10 351 175 403 T540 341 T880 340" /><path d="M-180 398 Q-10 364 175 409 T540 347 T880 340" /><path d="M-180 404 Q-10 377 175 415 T540 353 T880 340" /><path d="M-180 410 Q-10 390 175 421 T540 359 T880 340" /><path d="M-180 416 Q-10 403 175 427 T540 365 T880 340" /><path d="M-180 422 Q-10 416 175 433 T540 371 T880 340" /></g>
+<g transform="translate(414 60) rotate(-30)" fill="none" stroke="#ff899e" opacity=".35"><ellipse rx="105" ry="54"/><ellipse rx="135" ry="70"/></g>
+<g class="floating"><svg xmlns="http://www.w3.org/2000/svg" x="376" y="22" width="76" height="76" viewBox="0 0 40 40" role="img" aria-label="Location-based alerts">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#161b42"/><stop offset="1" stop-color="#343879"/></linearGradient><clipPath id="round"><rect width="40" height="40" rx="6"/></clipPath></defs>
+<style>
+@media(prefers-reduced-motion:no-preference){
+.twinkle{animation:pulse 3s ease-in-out infinite alternate}
+.locator{animation:hop 4s ease-in-out infinite}
+.lamp{animation:pulse 4.3s ease-in-out infinite alternate}
+.scan{animation:scan 5.4s ease-in-out infinite}
+.hen{animation:peck 6s steps(3,end) infinite;transform-origin:19px 29px}
+}
+@keyframes pulse{0%,15%{opacity:.3}85%,100%{opacity:1}}
+@keyframes hop{0%,100%{transform:none}50%{transform:translateY(-2px)}}
+@keyframes scan{0%,100%{transform:translateY(-9px);opacity:0}16%,84%{opacity:.86}50%{transform:translateY(10px);opacity:.52}}
+@keyframes peck{0%,60%,76%,95%,100%{transform:none}67%,86%{transform:rotate(14deg)}}
+</style>
+<g clip-path="url(#round)" shape-rendering="crispEdges"><rect width="40" height="40" fill="url(#sky)"/>
+<g class="twinkle">
+<path fill="#fff6e5" d="M4 10h3v1h-3zM5 9h1v3h-1zM32 5h1v1h-1zM36 12h1v1h-1zM28 8h1v1h-1zM9 4h1v1h-1zM3 26h1v1h-1zM8 23h1v1h-1zM34 23h3v1h-3zM35 22h1v3h-1zM17 5h1v1h-1z" />
+</g>
+<path fill="#172247" d="M0 30h40v10H0z" />
+<path fill="#0c1330" d="M3 22l10-4 13 4 10-4 4 17-13 4-14-4L0 39Z" />
+<path fill="#a9cdef" d="M4 22l9-3 13 4 9-4 4 14-12 5-14-4-12 4Z" />
+<path fill="#405995" d="M5 23l8-3 0 13-11 3Z" />
+<path fill="#29406b" d="M13 20l13 4 1 13-14-4Z" />
+<path fill="#405995" d="M26 24l8-3 3 11-10 5Z" />
+<path fill="#22616b" d="M4 27l6 2-7 5ZM28 28l7-4 1 6-6 1ZM17 29l6 2 3 5-12-4Z" />
+<path fill="#a9cdef" d="M3 29l6-2 4 1 9-2 5 3 8-4 1 1-9 5-5-3-9 2-4-1-6 2Z" />
+<path fill="#ffe09b" d="M5 32h4v-2h3v-3h4v-2h5v2h-4v2h-4v3h-3v2H5z" />
+<path fill="#fff6e5" d="M4 31h3v3h-3z" />
+<path fill="#0c1330" d="M17 26h8v1h-8z" />
+<g class="locator">
+<path fill="#ec5375" d="M18 4h6v1h-6zM16 5h2v1h-2zM24 5h2v1h-2zM15 6h1v1h-1zM26 6h1v1h-1zM14 7h1v1h-1zM27 7h1v1h-1zM14 8h1v1h-1zM27 8h1v1h-1zM13 9h1v1h-1zM28 9h1v1h-1zM13 10h1v1h-1zM28 10h1v1h-1zM13 11h1v1h-1zM28 11h1v1h-1zM13 12h1v1h-1zM28 12h1v1h-1zM13 13h1v1h-1zM28 13h1v1h-1zM14 14h1v1h-1zM27 14h1v1h-1zM14 15h1v1h-1zM27 15h1v1h-1zM15 16h1v1h-1zM26 16h1v1h-1zM15 17h2v1h-2zM25 17h2v1h-2zM16 18h2v1h-2zM24 18h2v1h-2zM17 19h2v1h-2zM23 19h2v1h-2zM18 20h2v1h-2zM22 20h2v1h-2zM19 21h4v1h-4zM20 22h2v1h-2z" />
+<path fill="#ff8d94" d="M18 5h6v1h-6zM16 6h10v1h-10zM15 7h3v1h-3zM24 7h3v1h-3zM15 8h2v1h-2zM25 8h2v1h-2zM14 9h2v1h-2zM26 9h2v1h-2zM14 10h2v1h-2zM26 10h2v1h-2zM14 11h2v1h-2zM26 11h2v1h-2zM14 12h2v1h-2zM26 12h2v1h-2zM14 13h2v1h-2zM26 13h2v1h-2zM15 14h2v1h-2zM25 14h2v1h-2zM15 15h3v1h-3zM24 15h3v1h-3zM16 16h10v1h-10zM17 17h8v1h-8zM18 18h6v1h-6zM19 19h4v1h-4zM20 20h2v1h-2z" />
+<path fill="#fff6e5" d="M18 7h6v1h-6zM17 8h8v1h-8zM16 9h3v1h-3zM23 9h3v1h-3zM16 10h2v1h-2zM24 10h2v1h-2zM16 11h2v1h-2zM24 11h2v1h-2zM16 12h2v1h-2zM24 12h2v1h-2zM16 13h3v1h-3zM23 13h3v1h-3zM17 14h8v1h-8zM18 15h6v1h-6z" />
+<path fill="#0c1330" d="M19 9h4v1h-4zM18 10h6v1h-6zM18 11h6v1h-6zM18 12h6v1h-6zM19 13h4v1h-4z" />
+</g>
+</g>
+</svg>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" fill="#f7faff">
+<text x="29" y="48" fill="#ff899e" font-size="16" font-weight="bold" letter-spacing="2">ROAD SAFETY</text>
+<text x="27" y="94" font-size="39" letter-spacing="-1.2" font-weight="bold">SafePath</text>
+<path d="M29 121H451" stroke="#ff899e" opacity=".35"/>
+<g font-size="24"><text x="29" y="165">Turn a driver’s hazard report into</text><text x="29" y="197">a warning for nearby drivers.</text></g>
+<g font-size="21" fill="#e0eafa"><text x="53" y="257">GPS-based incident reporting</text><text x="53" y="294">Live alerts through WebSockets</text></g>
+<path d="M29 246l6 6 10 -12M29 283l6 6 10 -12" stroke="#ff899e" stroke-width="3" fill="none"/>
+<rect x="20" y="350" width="440" height="49" rx="12" fill="#070f21" opacity=".89"/>
+<text x="240" y="382" text-anchor="middle" font-size="20" font-weight="bold" fill="#ff899e">React · Node.js · MongoDB</text>
+</g></g>
+<rect x="1" y="1" width="478" height="418" rx="21" fill="none" stroke="url(#rim)" stroke-width="2"/>
+<rect class="shine" x="2" y="2" width="476" height="416" rx="20" fill="none" stroke="#ff899e" stroke-width="2" stroke-dasharray="75 1675" stroke-linecap="round"/></svg>
