@@ -37,28 +37,7 @@ I'm **Siddhartha Singh**, a pre-final-year B.Tech Computer Science and Engineeri
 
 I build full-stack applications, develop AI-powered cybersecurity solutions and evaluate AI coding agents. I enjoy working on real-time systems, interactive 3D experiences and software that solves everyday problems.
 
-```yaml
-name: Siddhartha Singh
-location: Kanpur, India
-education: B.Tech CSE (2024–2028)
-institution: PSIT Kanpur
-
-current_roles:
-  - AI Coding Agent Evaluator @ Handshake AI
-  - Freelance Web Developer
-  - Technical Head @ IGNITIA 2K27
-  - College Ambassador @ IIT Bombay Techfest
-
-interests:
-  - Artificial Intelligence
-  - Cybersecurity
-  - Full-Stack Development
-  - Real-Time Systems
-  - Interactive 3D Experiences
-
-currently_building: CyberGuard AI
-open_to: Internships, Remote Opportunities and Collaborations
-```
+<img src="./about.svg" width="100%" alt="Siddhartha Singh, PSIT Kanpur CSE 2028. AI coding agent evaluator at Handshake AI, technical head of IGNITIA 2K27 and developer of CyberGuard AI. Open to internships and remote work." />
 
 <div align="center">
 
