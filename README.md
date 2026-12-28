@@ -161,20 +161,11 @@ I build full-stack applications, develop AI-powered cybersecurity solutions and 
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-<div align="center">
-
-<img src="./guard.svg" width="90" alt="CyberGuard AI"/>
-
-<h2>CyberGuard AI</h2>
-
-<img src="https://img.shields.io/badge/CYBERSECURITY-161B22?style=for-the-badge&logo=hackthebox&logoColor=58F7D5"/>
-
-<p><b>AI-powered phishing detection and threat intelligence</b></p>
-
-</div>
-
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/Siddhartha39/Cyberguard-AI"><img src="./card-guard.svg" width="100%" alt="CyberGuard AI — AI-powered phishing detection and threat intelligence" /></a>
+<p><a href="https://cyberguard-aii.vercel.app/"><strong>Live demo ↗</strong></a> · <a href="https://github.com/Siddhartha39/Cyberguard-AI"><strong>Source code</strong></a></p>
+<details><summary>CyberGuard AI details</summary>
+<p>AI-powered phishing detection and threat intelligence</p>
 <ul>
 <li>🛡️ Real-time phishing and brand impersonation detection</li>
 <li>🔍 URL, DNS and TLS analysis</li>
@@ -183,38 +174,15 @@ I build full-stack applications, develop AI-powered cybersecurity solutions and 
 <li>🧩 Chrome extension and Android security app</li>
 <li>🔐 Password breach and strength analysis</li>
 </ul>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,react,sklearn,tailwind&theme=dark" height="38" alt="CyberGuard stack"/>
-
-<br/><br/>
-
-<a href="https://cyberguard-aii.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Demo-58F7D5?style=for-the-badge&logo=vercel&logoColor=black"/>
-</a>
-<a href="https://github.com/Siddhartha39/Cyberguard-AI">
-<img src="https://img.shields.io/badge/Source_Code-21262D?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
+<img src="https://img.shields.io/badge/CYBERSECURITY-161B22?style=for-the-badge&logo=hackthebox&logoColor=58F7D5"/><br/><img src="https://skillicons.dev/icons?i=python,fastapi,react,sklearn,tailwind&theme=dark" height="38" alt="CyberGuard stack"/>
+</details>
 </td>
 
-<td width="50%" valign="top">
-
-<div align="center">
-
-<img src="./market.svg" width="90" alt="CampusKart"/>
-
-<h2>CampusKart</h2>
-
-<img src="https://img.shields.io/badge/PATENT_APPLICATION_PUBLISHED-161B22?style=for-the-badge&logo=googlescholar&logoColor=FFD700"/>
-
-<p><b>A digital marketplace and community for students</b></p>
-
-</div>
-
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/Siddhartha39/campuskart_93"><img src="./card-market.svg" width="100%" alt="CampusKart — A digital marketplace and community for students" /></a>
+<p><a href="https://www.campuskart.shop/"><strong>Live demo ↗</strong></a> · <a href="https://github.com/Siddhartha39/campuskart_93"><strong>Source code</strong></a> · <a href="https://drive.google.com/file/d/1_tJ8aHVgBbpGfgFHh5ZfyA5qSUS-Dwnl/view?usp=sharing"><strong>Patent application</strong></a></p>
+<details><summary>CampusKart details</summary>
+<p>A digital marketplace and community for students</p>
 <ul>
 <li>🛒 Peer-to-peer student marketplace</li>
 <li>💬 Real-time messaging and notifications</li>
@@ -223,46 +191,17 @@ I build full-stack applications, develop AI-powered cybersecurity solutions and 
 <li>🤝 Student networking and collaboration</li>
 <li>📜 Co-inventor on a published patent application</li>
 </ul>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,typescript,firebase,supabase,tailwind&theme=dark" height="38" alt="CampusKart stack"/>
-
-<br/><br/>
-
-<a href="https://www.campuskart.shop/">
-<img src="https://img.shields.io/badge/Live_Demo-58F7D5?style=for-the-badge&logo=googlechrome&logoColor=black"/>
-</a>
-<a href="https://github.com/Siddhartha39/campuskart_93">
-<img src="https://img.shields.io/badge/Source_Code-21262D?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<a href="https://drive.google.com/file/d/1_tJ8aHVgBbpGfgFHh5ZfyA5qSUS-Dwnl/view?usp=sharing">
-<img src="https://img.shields.io/badge/View_Patent_Application-FFD700?style=flat-square&logo=googledrive&logoColor=black"/>
-</a>
-
-</div>
-
+<img src="https://img.shields.io/badge/PATENT_APPLICATION_PUBLISHED-161B22?style=for-the-badge&logo=googlescholar&logoColor=FFD700"/><br/><img src="https://skillicons.dev/icons?i=react,typescript,firebase,supabase,tailwind&theme=dark" height="38" alt="CampusKart stack"/>
+</details>
 </td>
 </tr>
 
 <tr>
-<td width="50%" valign="top">
-
-<div align="center">
-
-<img src="./route.svg" width="90" alt="SafePath"/>
-
-<h2>SafePath</h2>
-
-<img src="https://img.shields.io/badge/REAL--TIME_SYSTEMS-161B22?style=for-the-badge&logo=googlemaps&logoColor=FF758F"/>
-
-<p><b>Real-time road safety and hazard alert platform</b></p>
-
-</div>
-
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/Siddhartha39/Safepath"><img src="./card-route.svg" width="100%" alt="SafePath — Real-time road safety and hazard alert platform" /></a>
+<p><a href="https://github.com/Siddhartha39/Safepath"><strong>Source code</strong></a></p>
+<details><summary>SafePath details</summary>
+<p>Real-time road safety and hazard alert platform</p>
 <ul>
 <li>📍 GPS-based location tracking</li>
 <li>🚨 Instant accident and hazard alerts</li>
@@ -270,35 +209,15 @@ I build full-stack applications, develop AI-powered cybersecurity solutions and 
 <li>🗄️ Optimized MongoDB queries for faster alerts</li>
 <li>🗺️ Location-based warnings for nearby drivers</li>
 </ul>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,js&theme=dark" height="38" alt="SafePath stack"/>
-
-<br/><br/>
-
-<a href="https://github.com/Siddhartha39/Safepath">
-<img src="https://img.shields.io/badge/Explore_Repository-FF758F?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</div>
-
+<img src="https://img.shields.io/badge/REAL--TIME_SYSTEMS-161B22?style=for-the-badge&logo=googlemaps&logoColor=FF758F"/><br/><img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,js&theme=dark" height="38" alt="SafePath stack"/>
+</details>
 </td>
 
-<td width="50%" valign="top">
-
-<div align="center">
-
-<img src="./farm.svg" width="90" alt="SwasthFarm"/>
-
-<h2>SwasthFarm</h2>
-
-<img src="https://img.shields.io/badge/AI_%26_AGRITECH-161B22?style=for-the-badge&logo=leaflet&logoColor=98E88B"/>
-
-<p><b>AI-assisted poultry health and farm management</b></p>
-
-</div>
-
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/Siddhartha39/SwasthFarm"><img src="./card-farm.svg" width="100%" alt="SwasthFarm — AI-assisted poultry health and farm management" /></a>
+<p><a href="https://swasthfarm.netlify.app/"><strong>Live demo ↗</strong></a> · <a href="https://github.com/Siddhartha39/SwasthFarm"><strong>Source code</strong></a></p>
+<details><summary>SwasthFarm details</summary>
+<p>AI-assisted poultry health and farm management</p>
 <ul>
 <li>🐔 Designed to monitor 10,000+ birds</li>
 <li>🌦️ Automated weather-based alerts</li>
@@ -306,97 +225,40 @@ I build full-stack applications, develop AI-powered cybersecurity solutions and 
 <li>📊 Real-time farm monitoring with Firebase</li>
 <li>🌱 Livestock health management dashboard</li>
 </ul>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,firebase,netlify&theme=dark" height="38" alt="SwasthFarm stack"/>
-
-<br/><br/>
-
-<a href="https://swasthfarm.netlify.app/">
-<img src="https://img.shields.io/badge/Live_Demo-98E88B?style=for-the-badge&logo=netlify&logoColor=black"/>
-</a>
-<a href="https://github.com/Siddhartha39/SwasthFarm">
-<img src="https://img.shields.io/badge/Source_Code-21262D?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
+<img src="https://img.shields.io/badge/AI_%26_AGRITECH-161B22?style=for-the-badge&logo=leaflet&logoColor=98E88B"/><br/><img src="https://skillicons.dev/icons?i=html,css,js,firebase,netlify&theme=dark" height="38" alt="SwasthFarm stack"/>
+</details>
 </td>
 </tr>
 
 <tr>
-<td width="50%" valign="top">
-
-<div align="center">
-
-<h1>🌊</h1>
-
-<h2>PRAVAH AI</h2>
-
-<img src="https://img.shields.io/badge/AVINYA_2026-FINALIST-9D8CFF?style=for-the-badge"/>
-
-<p><b>Disaster intelligence and emergency routing platform</b></p>
-
-</div>
-
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/Siddhartha39/Pravah-AI"><img src="./card-water.svg" width="100%" alt="PRAVAH AI — Disaster intelligence and emergency routing platform" /></a>
+<p><a href="https://pravah-ai-kappa.vercel.app/"><strong>Live demo ↗</strong></a> · <a href="https://github.com/Siddhartha39/Pravah-AI"><strong>Source code</strong></a></p>
+<details><summary>PRAVAH AI details</summary>
+<p>Disaster intelligence and emergency routing platform</p>
 <ul>
 <li>📡 Citizen SOS and IoT telemetry processing</li>
 <li>🗺️ Live hazard geofencing</li>
 <li>🚑 Risk-aware evacuation routing</li>
 <li>🔊 Voice-based emergency warnings</li>
 </ul>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,fastapi,firebase,python&theme=dark" height="38" alt="PRAVAH stack"/>
-
-<br/><br/>
-
-<a href="https://pravah-ai-kappa.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Demo-9D8CFF?style=for-the-badge&logo=vercel&logoColor=black"/>
-</a>
-<a href="https://github.com/Siddhartha39/Pravah-AI">
-<img src="https://img.shields.io/badge/Source_Code-21262D?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
+<img src="https://img.shields.io/badge/AVINYA_2026-FINALIST-9D8CFF?style=for-the-badge"/><br/><img src="https://skillicons.dev/icons?i=react,fastapi,firebase,python&theme=dark" height="38" alt="PRAVAH stack"/>
+</details>
 </td>
 
-<td width="50%" valign="top">
-
-<div align="center">
-
-<h1>⚡</h1>
-
-<h2>Waste2Watt</h2>
-
-<img src="https://img.shields.io/badge/CLEAN_ENERGY-SUSTAINABILITY-58F7D5?style=for-the-badge"/>
-
-<p><b>Smart waste-to-energy management platform</b></p>
-
-</div>
-
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/Siddhartha39/Waste2watt"><img src="./card-energy.svg" width="100%" alt="Waste2Watt — Smart waste-to-energy management platform" /></a>
+<p><a href="https://github.com/Siddhartha39/Waste2watt"><strong>Source code</strong></a></p>
+<details><summary>Waste2Watt details</summary>
+<p>Smart waste-to-energy management platform</p>
 <ul>
 <li>♻️ Organic waste collection management</li>
 <li>👁️ Computer vision for waste classification</li>
 <li>🚚 Optimized collection routes</li>
 <li>📡 IoT monitoring and energy tracking</li>
 </ul>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=react,typescript,tailwind,vite&theme=dark" height="38" alt="Waste2Watt stack"/>
-
-<br/><br/>
-
-<a href="https://github.com/Siddhartha39/Waste2watt">
-<img src="https://img.shields.io/badge/Explore_Repository-58F7D5?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
-
-</div>
-
+<img src="https://img.shields.io/badge/CLEAN_ENERGY-SUSTAINABILITY-58F7D5?style=for-the-badge"/><br/><img src="https://skillicons.dev/icons?i=react,typescript,tailwind,vite&theme=dark" height="38" alt="Waste2Watt stack"/>
+</details>
 </td>
 </tr>
 </table>
@@ -432,36 +294,24 @@ I also enjoy turning traditional websites into interactive experiences with 3D e
 <table>
 <tr>
 
-<td width="50%" align="center" valign="top">
-
-<h3>🏰 Nevermore Mansion</h3>
-
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/Siddhartha39/portfolio-nevermore"><img src="./card-castle.svg" width="100%" alt="Nevermore Mansion — An interactive 3D portfolio where visitors explore rooms, discover hidden clues and unlock secret puzzles." /></a>
+<p><a href="https://github.com/Siddhartha39/portfolio-nevermore"><strong>Source code</strong></a></p>
+<details><summary>Nevermore Mansion details</summary>
 <p>An interactive 3D portfolio where visitors explore rooms, discover hidden clues and unlock secret puzzles.</p>
 
 <img src="https://img.shields.io/badge/3D-Interactive_Portfolio-9D8CFF?style=flat-square"/>
-
-<br/><br/>
-
-<a href="https://github.com/Siddhartha39/portfolio-nevermore">
-<img src="https://img.shields.io/badge/Explore_Project-21262D?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
+</details>
 </td>
 
-<td width="50%" align="center" valign="top">
-
-<h3>🌌 Multiverse 039</h3>
-
+<td width="50%" valign="top" align="center">
+<a href="https://github.com/Siddhartha39?tab=repositories"><img src="./card-orbit.svg" width="100%" alt="Multiverse 039 — An experimental 3D portfolio exploring cinematic camera movement, interactive environments and seamless world transitions." /></a>
+<p><a href="https://github.com/Siddhartha39?tab=repositories"><strong>Repositories</strong></a></p>
+<details><summary>Multiverse 039 details</summary>
 <p>An experimental 3D portfolio exploring cinematic camera movement, interactive environments and seamless world transitions.</p>
 
 <img src="https://img.shields.io/badge/WebGL-Cinematic_Experience-58F7D5?style=flat-square"/>
-
-<br/><br/>
-
-<a href="https://github.com/Siddhartha39?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_Repositories-21262D?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
+</details>
 </td>
 
 </tr>
