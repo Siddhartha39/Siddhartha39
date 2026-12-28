@@ -49,7 +49,7 @@ I build full-stack applications, develop AI-powered cybersecurity solutions and 
 
 <!-- ==================== EXPERIENCE ==================== -->
 
-## 💼 Experience & Leadership
+<h2><img src="./experience.svg" width="100%" alt="Experience &amp; Leadership" /></h2>
 
 ### 🤖 AI Coding Agent Evaluator — Handshake AI
 
@@ -93,7 +93,7 @@ I build full-stack applications, develop AI-powered cybersecurity solutions and 
 
 <!-- ==================== TECHNOLOGY STACK ==================== -->
 
-<h2 align="center">🛠️ Technology Stack</h2>
+<h2><img src="./stack.svg" width="100%" alt="Technology Stack" /></h2>
 
 <div align="center">
 
@@ -153,7 +153,7 @@ I build full-stack applications, develop AI-powered cybersecurity solutions and 
 
 <!-- ==================== FEATURED PROJECTS ==================== -->
 
-<h2 align="center">🚀 Featured Projects</h2>
+<h2><img src="./projects.svg" width="100%" alt="Featured Projects" /></h2>
 
 <p align="center">
   <i>Cybersecurity • Artificial Intelligence • Real-Time Applications</i>
@@ -415,7 +415,7 @@ I build full-stack applications, develop AI-powered cybersecurity solutions and 
 
 <!-- ==================== CREATIVE DEVELOPMENT ==================== -->
 
-<h2 align="center">🎮 Creative Development</h2>
+<h2><img src="./creative.svg" width="100%" alt="Creative Development" /></h2>
 
 <div align="center">
 
@@ -471,7 +471,7 @@ I also enjoy turning traditional websites into interactive experiences with 3D e
 
 <!-- ==================== ACHIEVEMENTS ==================== -->
 
-<h2 align="center">🏆 Achievements & Recognition</h2>
+<h2><img src="./awards.svg" width="100%" alt="Achievements &amp; Recognition" /></h2>
 
 <div align="center">
 
@@ -499,7 +499,7 @@ I also enjoy turning traditional websites into interactive experiences with 3D e
 
 <!-- ==================== RESEARCH AND INNOVATION ==================== -->
 
-## 📚 Research & Innovation
+<h2><img src="./research.svg" width="100%" alt="Research &amp; Innovation" /></h2>
 
 ### 📜 CampusKart — Published Patent Application
 
@@ -535,7 +535,7 @@ My research explores phishing and brand impersonation detection through a combin
 
 <!-- ==================== GITHUB ANALYTICS ==================== -->
 
-<h2 align="center">📊 GitHub Analytics</h2>
+<h2><img src="./analytics.svg" width="100%" alt="GitHub Analytics" /></h2>
 
 <div align="center">
 
@@ -562,7 +562,7 @@ My research explores phishing and brand impersonation detection through a combin
 
 <!-- ==================== CURRENT FOCUS ==================== -->
 
-## 🎯 Currently Exploring
+<h2><img src="./exploring.svg" width="100%" alt="Currently Exploring" /></h2>
 
 - 🧠 AI coding agents and model evaluation
 - 🛡️ Explainable phishing detection and cybersecurity
@@ -575,7 +575,7 @@ My research explores phishing and brand impersonation detection through a combin
 
 <!-- ==================== CONTACT ==================== -->
 
-<h2 align="center">🤝 Let's Connect</h2>
+<h2><img src="./connect.svg" width="100%" alt="Let's Connect" /></h2>
 
 <div align="center">
 
