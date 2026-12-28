@@ -418,6 +418,8 @@ My research explores phishing and brand impersonation detection through a combin
 
 <img src="./panel-numbers.svg" width="100%" alt="Six featured apps and two interactive portfolios" />
 
+<img width="100%" src="./arcade.svg" alt="Pixel Run — a robot collects GitHub contributions while two drones give chase" />
+
 <details>
 <summary><strong>View live GitHub stats, streak and contribution graph</strong></summary>
 
