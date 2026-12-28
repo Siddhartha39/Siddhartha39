@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 40 40" role="img" aria-label="Farm monitoring">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#28346c"/><stop offset="1" stop-color="#ffb17d"/></linearGradient><clipPath id="round"><rect width="40" height="40" rx="6"/></clipPath></defs>
+<style>
+@media(prefers-reduced-motion:no-preference){
+.twinkle{animation:pulse 3s ease-in-out infinite alternate}
+.locator{animation:hop 4s ease-in-out infinite}
+.lamp{animation:pulse 4.3s ease-in-out infinite alternate}
+.scan{animation:scan 5.4s ease-in-out infinite}
+.hen{animation:peck 6s steps(3,end) infinite;transform-origin:19px 29px}
+}
+@keyframes pulse{0%,15%{opacity:.3}85%,100%{opacity:1}}
+@keyframes hop{0%,100%{transform:none}50%{transform:translateY(-2px)}}
+@keyframes scan{0%,100%{transform:translateY(-9px);opacity:0}16%,84%{opacity:.86}50%{transform:translateY(10px);opacity:.52}}
+@keyframes peck{0%,60%,76%,95%,100%{transform:none}67%,86%{transform:rotate(14deg)}}
+</style>
+<g clip-path="url(#round)" shape-rendering="crispEdges"><rect width="40" height="40" fill="url(#sky)"/>
+<g class="twinkle">
+<path fill="#fff6e5" d="M4 10h3v1h-3zM5 9h1v3h-1zM32 5h1v1h-1zM36 12h1v1h-1zM28 8h1v1h-1zM9 4h1v1h-1zM3 26h1v1h-1zM8 23h1v1h-1zM34 23h3v1h-3zM35 22h1v3h-1zM17 5h1v1h-1z" />
+</g>
+<path fill="#ffe09b" d="M30 6h4v1h-4zM28 7h8v1h-8zM28 8h1v1h-1zM35 8h1v1h-1zM27 9h1v1h-1zM36 9h1v1h-1zM27 10h1v1h-1zM36 10h1v1h-1zM27 11h1v1h-1zM36 11h1v1h-1zM27 12h1v1h-1zM36 12h1v1h-1zM28 13h1v1h-1zM35 13h1v1h-1zM28 14h8v1h-8zM30 15h4v1h-4z" />
+<path fill="#fff6e5" d="M29 8h6v1h-6zM28 9h8v1h-8zM28 10h8v1h-8zM28 11h8v1h-8zM28 12h8v1h-8zM29 13h6v1h-6z" />
+<path fill="#528f8c" d="M0 19h7v2h6v2h12v-3h6v-2h9v22H0z" />
+<path fill="#22616b" d="M0 26h7v-2h12v2h10v-2h11v16H0z" />
+<path fill="#172247" d="M0 32h40v8h-40z" />
+<path fill="#a3e085" d="M3 31h2v1h-2zM6 28h1v2h-1zM29 32h3v1h-3zM34 27h2v1h-2zM26 35h2v1h-2zM11 35h2v1h-2zM7 32h1v1h-1z" />
+<path fill="#0c1330" d="M10 32h17v2h-17z" />
+<path fill="#ffb073" d="M14 28h2v4h-2zM21 28h2v4h-2zM14 31h4v1h-4zM21 31h4v1h-4z" />
+<g class="hen">
+<path fill="#ec5375" d="M23 9h2v1h-2zM26 9h2v1h-2zM22 10h7v1h-7zM23 11h6v1h-6zM26 18h3v1h-3zM26 19h3v1h-3zM27 20h1v1h-1z" />
+<path fill="#ff8d94" d="M22 11h1v1h-1z" />
+<path fill="#fff6e5" d="M21 12h8v1h-8zM20 13h10v1h-10zM20 14h6v1h-6zM28 14h2v1h-2zM20 15h6v1h-6zM28 15h3v1h-3zM20 16h9v1h-9zM9 17h2v1h-2zM19 17h10v1h-10zM10 18h2v1h-2zM19 18h7v1h-7zM10 19h16v1h-16zM9 20h18v1h-18zM10 21h2v1h-2zM20 21h8v1h-8zM11 22h9v1h-9zM21 22h7v1h-7zM11 23h10v1h-10zM22 23h6v1h-6zM12 24h8v1h-8zM21 24h6v1h-6zM13 25h4v1h-4zM20 25h6v1h-6zM14 26h11v1h-11z" />
+<path fill="#0c1330" d="M26 14h2v1h-2zM26 15h2v1h-2z" />
+<path fill="#ffe09b" d="M31 15h1v1h-1zM29 16h3v1h-3z" />
+<path fill="#a9cdef" d="M8 16h2v1h-2zM8 17h1v1h-1zM11 17h1v1h-1zM9 18h1v1h-1zM12 18h1v1h-1zM18 18h1v1h-1zM8 19h2v1h-2zM8 20h1v1h-1zM9 21h1v1h-1zM12 21h8v1h-8zM10 22h1v1h-1zM20 22h1v1h-1zM10 23h1v1h-1zM21 23h1v1h-1zM11 24h1v1h-1zM20 24h1v1h-1zM27 24h1v1h-1zM11 25h2v1h-2zM17 25h3v1h-3zM26 25h1v1h-1zM12 26h2v1h-2zM25 26h1v1h-1zM14 27h11v1h-11z" />
+<path fill="#ffb073" d="M29 17h3v1h-3z" />
+</g>
+</g>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 40 40" role="img" aria-label="Location-based alerts">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#161b42"/><stop offset="1" stop-color="#343879"/></linearGradient><clipPath id="round"><rect width="40" height="40" rx="6"/></clipPath></defs>
+<style>
+@media(prefers-reduced-motion:no-preference){
+.twinkle{animation:pulse 3s ease-in-out infinite alternate}
+.locator{animation:hop 4s ease-in-out infinite}
+.lamp{animation:pulse 4.3s ease-in-out infinite alternate}
+.scan{animation:scan 5.4s ease-in-out infinite}
+.hen{animation:peck 6s steps(3,end) infinite;transform-origin:19px 29px}
+}
+@keyframes pulse{0%,15%{opacity:.3}85%,100%{opacity:1}}
+@keyframes hop{0%,100%{transform:none}50%{transform:translateY(-2px)}}
+@keyframes scan{0%,100%{transform:translateY(-9px);opacity:0}16%,84%{opacity:.86}50%{transform:translateY(10px);opacity:.52}}
+@keyframes peck{0%,60%,76%,95%,100%{transform:none}67%,86%{transform:rotate(14deg)}}
+</style>
+<g clip-path="url(#round)" shape-rendering="crispEdges"><rect width="40" height="40" fill="url(#sky)"/>
+<g class="twinkle">
+<path fill="#fff6e5" d="M4 10h3v1h-3zM5 9h1v3h-1zM32 5h1v1h-1zM36 12h1v1h-1zM28 8h1v1h-1zM9 4h1v1h-1zM3 26h1v1h-1zM8 23h1v1h-1zM34 23h3v1h-3zM35 22h1v3h-1zM17 5h1v1h-1z" />
+</g>
+<path fill="#172247" d="M0 30h40v10H0z" />
+<path fill="#0c1330" d="M3 22l10-4 13 4 10-4 4 17-13 4-14-4L0 39Z" />
+<path fill="#a9cdef" d="M4 22l9-3 13 4 9-4 4 14-12 5-14-4-12 4Z" />
+<path fill="#405995" d="M5 23l8-3 0 13-11 3Z" />
+<path fill="#29406b" d="M13 20l13 4 1 13-14-4Z" />
+<path fill="#405995" d="M26 24l8-3 3 11-10 5Z" />
+<path fill="#22616b" d="M4 27l6 2-7 5ZM28 28l7-4 1 6-6 1ZM17 29l6 2 3 5-12-4Z" />
+<path fill="#a9cdef" d="M3 29l6-2 4 1 9-2 5 3 8-4 1 1-9 5-5-3-9 2-4-1-6 2Z" />
+<path fill="#ffe09b" d="M5 32h4v-2h3v-3h4v-2h5v2h-4v2h-4v3h-3v2H5z" />
+<path fill="#fff6e5" d="M4 31h3v3h-3z" />
+<path fill="#0c1330" d="M17 26h8v1h-8z" />
+<g class="locator">
+<path fill="#ec5375" d="M18 4h6v1h-6zM16 5h2v1h-2zM24 5h2v1h-2zM15 6h1v1h-1zM26 6h1v1h-1zM14 7h1v1h-1zM27 7h1v1h-1zM14 8h1v1h-1zM27 8h1v1h-1zM13 9h1v1h-1zM28 9h1v1h-1zM13 10h1v1h-1zM28 10h1v1h-1zM13 11h1v1h-1zM28 11h1v1h-1zM13 12h1v1h-1zM28 12h1v1h-1zM13 13h1v1h-1zM28 13h1v1h-1zM14 14h1v1h-1zM27 14h1v1h-1zM14 15h1v1h-1zM27 15h1v1h-1zM15 16h1v1h-1zM26 16h1v1h-1zM15 17h2v1h-2zM25 17h2v1h-2zM16 18h2v1h-2zM24 18h2v1h-2zM17 19h2v1h-2zM23 19h2v1h-2zM18 20h2v1h-2zM22 20h2v1h-2zM19 21h4v1h-4zM20 22h2v1h-2z" />
+<path fill="#ff8d94" d="M18 5h6v1h-6zM16 6h10v1h-10zM15 7h3v1h-3zM24 7h3v1h-3zM15 8h2v1h-2zM25 8h2v1h-2zM14 9h2v1h-2zM26 9h2v1h-2zM14 10h2v1h-2zM26 10h2v1h-2zM14 11h2v1h-2zM26 11h2v1h-2zM14 12h2v1h-2zM26 12h2v1h-2zM14 13h2v1h-2zM26 13h2v1h-2zM15 14h2v1h-2zM25 14h2v1h-2zM15 15h3v1h-3zM24 15h3v1h-3zM16 16h10v1h-10zM17 17h8v1h-8zM18 18h6v1h-6zM19 19h4v1h-4zM20 20h2v1h-2z" />
+<path fill="#fff6e5" d="M18 7h6v1h-6zM17 8h8v1h-8zM16 9h3v1h-3zM23 9h3v1h-3zM16 10h2v1h-2zM24 10h2v1h-2zM16 11h2v1h-2zM24 11h2v1h-2zM16 12h2v1h-2zM24 12h2v1h-2zM16 13h3v1h-3zM23 13h3v1h-3zM17 14h8v1h-8zM18 15h6v1h-6z" />
+<path fill="#0c1330" d="M19 9h4v1h-4zM18 10h6v1h-6zM18 11h6v1h-6zM18 12h6v1h-6zM19 13h4v1h-4z" />
+</g>
+</g>
+</svg>
